@@ -1,6 +1,6 @@
 {
   "name": "@boussole/engine",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Moteur de calcul basé sur l'étude des symptômes (double vérification température + signe secondaire), fonctions pures, zéro dépendance.",
   "type": "module",
   "license": "AGPL-3.0-or-later",

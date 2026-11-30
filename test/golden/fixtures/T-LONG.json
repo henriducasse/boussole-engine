@@ -1,7 +1,7 @@
 {
   "id": "T-LONG",
   "kind": "evaluate",
-  "doc": "SPEC.md - LTL + règle standard. Le document ne borne pas le jour du candidat (un relevé devient candidat dès qu’il dépasse strictement la LTL, après au moins six relevés déjà enregistrés) ; cette fixture de 30 jours avec hausse confirmée au jour 20 le vérifie. La validation clinique attend la conseillère qualifiée de la méthode.",
+  "doc": "SPEC.md - LTL + règle standard. Le document ne borne pas le jour du candidat (un relevé devient candidat dès qu’il dépasse strictement la LTL, après au moins six relevés déjà enregistrés) ; cette fixture de 30 jours avec hausse confirmée au jour 20 le vérifie.",
   "secondarySymptom": "mucus",
   "days": [
     { "day": 1, "bleeding": 2, "temperature": 36.4 },

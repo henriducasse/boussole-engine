@@ -4,7 +4,7 @@ import { hasApplicableSign, isFertileSign } from './preovulatory.js';
 
 /**
  * @ruleRef X-POST
- * docs/contrat-moteur.md §2 ter - règle propre à Boussole (issue #86), pas une règle de la méthode :
+ * docs/contrat-moteur.md §2 ter - règle propre à Boussole (issue #86), pas de la méthode :
  * après la validation, la glaire (ou le col) reste lue jusqu'à la fin du cycle.
  * Elle ne peut que retirer des jours infertiles.
  * @param {import('./index.js').CycleDay[]} cycle
